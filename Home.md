@@ -17,6 +17,7 @@
 |张悦*|🌻向日葵|练功劵太多(doge)|[poki](https://poki.com)|
 |王銘*|🌰坚果|<sub><sub><sub><sub><sub><sub><sub><sup><sub><sub><sub><sub>~胖子~</sub></sub></sub></sub></sup></sub></sub></sub></sub></sub></sub></sub>|<ins>`郎朗,五香蛋,小干巴土豆`</ins>|
 |叶子*|🌰💣土豆地雷|按揉小叶子,刮上眼眶......|<span style="color: blue;">*********叶子,你咋还不上号\~\~*********</span>![Markdown Logo](https://static.xiaohoucode.com/prod-env/images/avatar/default/student/s3.png "Markdown图标")|
-|张浩*|🫛豌豆射手|豌豆都是A班,显而易见|***干掉耗子 114514/∞*** |
+|张浩* <font size="7">__*(交作文!!!!!!!!!!!!!!!!!!!!!!!)*__</font> |🫛豌豆射手|豌豆都是A班,显而易见|***干掉耗子 114514/∞*** |
 |张宸*|🪴👄大嘴花|栾某课上换座位|啃老师(栾某已疯)|
+|朱晟*|🫛🫛双发射手|双发没五阶,老朱不上课|<sub><sub>~~黄\~子\~希\~~~</sub></sub>|
 
